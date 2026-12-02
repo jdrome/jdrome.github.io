@@ -1,0 +1,12 @@
+# Optional: deploys this folder as a free static site on Render.
+# In Render: New + > Blueprint > pick this repo. No build step is needed.
+services:
+  - type: web
+    name: jose-romero-portfolio
+    runtime: static
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: true
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=86400

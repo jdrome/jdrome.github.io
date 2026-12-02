@@ -3,239 +3,409 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Jose Romero — software developer, mentor to 400+ CS students, and winning pitch presenter. Milwaukee, WI." />
-  <title>Jose Romero — Portfolio</title>
+  <title>Jose Romero — Software Engineer &amp; Future Product Manager</title>
+  <meta name="description" content="Jose Romero: Chicago-born, Milwaukee-based developer with a UW-Madison business degree. Open to Software Engineering, Product Management and Business Analyst roles." />
+  <meta property="og:title" content="Jose Romero — Chicago-born, Milwaukee-built" />
+  <meta property="og:description" content="Software developer with a business background. See DataLager, Pas, and my résumé." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1B2B'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%2341B6E6'%3EJR%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ===================== NAVIGATION ===================== -->
-  <nav class="navbar">
-    <a href="#top" class="nav-logo">JDR</a>
+  <!-- ===================== NAV ===================== -->
+  <nav class="navbar" aria-label="Main">
+    <a href="#top" class="nav-logo"><span class="logo-mark">JR</span><span class="logo-text">Jose Romero</span></a>
     <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
+      <a href="#story">Story</a>
+      <a href="#next-stop">Next stop</a>
       <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="#experience">Experience</a>
+      <a href="#resume">Résumé</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </div>
   </nav>
 
-  <!-- ===================== HERO / INTRO ===================== -->
+  <!-- ===================== HERO ===================== -->
   <header id="top" class="hero">
-    <img class="profile-photo" src="profile.jpg" alt="Portrait of Jose Romero smiling" width="180" height="180" />
-    <p class="eyebrow">Software Developer &middot; Mentor &middot; Milwaukee, WI</p>
-    <h1>Hi, I'm Jose Romero!</h1>
-    <p class="tagline">I build software, teach it to hundreds of people, and win rooms over with a good demo.</p>
-
-    <div class="hero-actions">
-      <a href="#experience" class="button">See My Experience</a>
-      <a href="#projects" class="button button-ghost">See My Work</a>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="photo-ring">
+        <img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Jose Romero smiling" width="200" height="200" />
+      </div>
+      <p class="eyebrow"><span class="star" aria-hidden="true">&#9733;</span> Chicago-born &middot; Milwaukee-built</p>
+      <h1>Hi, I'm Jose Romero.</h1>
+      <p class="tagline">
+        I build useful software and I know the business it has to serve.
+        A marketing degree, a few years in ad tech, and a lot of code later, I'm aiming at
+        <strong>software engineering</strong> and <strong>product management</strong>.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="button">See my projects</a>
+        <a href="assets/Jose_Romero_Resume.pdf" class="button button-ghost" download>Download résumé</a>
+      </div>
     </div>
 
-    <!-- Brag strip: numbers pulled straight from my experience -->
-    <ul class="stats" aria-label="Career highlights">
-      <li class="stat">
-        <span class="stat-num" data-count="400" data-suffix="+">400+</span>
-        <span class="stat-label">CS students mentored</span>
-      </li>
-      <li class="stat">
-        <span class="stat-num">1<small> of </small>4</span>
-        <span class="stat-label">Teams &mdash; my pitch won</span>
-      </li>
-      <li class="stat">
-        <span class="stat-num" data-count="3">3</span>
-        <span class="stat-label">Orgs: tech, edtech &amp; adtech</span>
-      </li>
-      <li class="stat">
-        <span class="stat-num" data-count="10" data-suffix="">10</span>
-        <span class="stat-label">Week Python course taught</span>
-      </li>
-    </ul>
+    <!-- Skyline: Chicago (left) to Milwaukee (right), joined by the I-94 route -->
+    <svg class="skyline" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax meet" role="img"
+         aria-label="Illustration: Chicago skyline with the Willis Tower, Hancock Center, Cloud Gate and an L train on the left; Milwaukee's City Hall tower and the Art Museum's wings on the right; a dotted route joins them.">
+      <defs>
+        <linearGradient id="bean" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f6f9ff" /><stop offset=".5" stop-color="#93abc6" /><stop offset="1" stop-color="#3b5472" />
+        </linearGradient>
+        <pattern id="win" width="9" height="11" patternUnits="userSpaceOnUse">
+          <rect x="2" y="3" width="3" height="4" fill="#F7D774" opacity=".6" />
+        </pattern>
+        <path id="willis" d="M296 300V150h22V96h22V62h34V96h22V150h22V300z" />
+        <path id="hancock" d="M426 300L437 82H479L490 300z" />
+        <path id="cityhall" d="M884 300V196h24V128h34V196h24V300z" />
+        <path id="nwm" d="M1040 300V100l23-16 23 16V300z" />
+      </defs>
+
+      <!-- Chicago: back layer -->
+      <g fill="#183656">
+        <rect x="8" y="150" width="46" height="150" /><rect x="60" y="112" width="40" height="188" />
+        <rect x="206" y="128" width="50" height="172" /><rect x="262" y="172" width="30" height="128" />
+        <rect x="392" y="118" width="34" height="182" /><rect x="506" y="138" width="44" height="162" />
+        <rect x="556" y="176" width="34" height="124" /><rect x="598" y="152" width="40" height="148" />
+      </g>
+      <!-- Chicago: front layer -->
+      <g fill="#0c1d33">
+        <rect x="112" y="162" width="62" height="138" /><rect x="180" y="192" width="40" height="108" />
+        <rect x="498" y="190" width="52" height="110" />
+      </g>
+      <use href="#willis" fill="#0c1d33" /><use href="#willis" fill="url(#win)" />
+      <use href="#hancock" fill="#0c1d33" /><use href="#hancock" fill="url(#win)" />
+      <g stroke="#0c1d33" stroke-width="3"><path d="M338 62V22M362 62V28M449 82V40M468 82V40" /></g>
+      <g stroke="#183656" stroke-width="1.5" fill="none"><path d="M437 82L490 300M479 82L426 300M431 190H485" /></g>
+      <rect x="112" y="162" width="62" height="138" fill="url(#win)" /><rect x="498" y="190" width="52" height="110" fill="url(#win)" />
+
+      <!-- The L: elevated track + train -->
+      <path d="M0 236H700" stroke="#41B6E6" stroke-width="3" />
+      <path d="M0 240H700" stroke="#41B6E6" stroke-width="1" opacity=".5" />
+      <g class="train">
+        <rect x="-150" y="218" width="64" height="16" rx="4" fill="#d6dee8" />
+        <rect x="-82" y="218" width="64" height="16" rx="4" fill="#d6dee8" />
+        <g fill="#0c1d33"><rect x="-144" y="222" width="8" height="6" /><rect x="-130" y="222" width="8" height="6" /><rect x="-116" y="222" width="8" height="6" /><rect x="-76" y="222" width="8" height="6" /><rect x="-62" y="222" width="8" height="6" /><rect x="-48" y="222" width="8" height="6" /></g>
+        <rect x="-150" y="230" width="132" height="3" fill="#C8102E" />
+      </g>
+
+      <!-- Cloud Gate ("the Bean") -->
+      <path d="M118 290C116 264 160 252 206 260C238 266 238 288 226 290C208 282 196 292 178 292C152 294 120 298 118 290Z" fill="url(#bean)" />
+      <ellipse cx="170" cy="266" rx="30" ry="6" fill="#fff" opacity=".45" />
+      <path d="M96 296H250" stroke="#0c1d33" stroke-width="4" />
+
+      <!-- The route between the two cities -->
+      <path id="route" d="M570 206C680 74 820 74 912 176" fill="none" stroke="#F2B632" stroke-width="2.5" stroke-dasharray="3 8" stroke-linecap="round" />
+      <circle r="5" fill="#F2B632"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#route" /></animateMotion></circle>
+      <text x="741" y="92" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" fill="#F6EFDC" opacity=".9">I-94 &#183; ~90 mi</text>
+      <circle cx="741" cy="38" r="22" fill="#F6EFDC" opacity=".92" />
+
+      <g font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#F6EFDC" letter-spacing="3">
+        <text x="150" y="96" text-anchor="middle">CHICAGO</text>
+        <text x="1160" y="60" text-anchor="middle">MILWAUKEE</text>
+      </g>
+      <!-- Lake Michigan -->
+      <g fill="none" stroke="#41B6E6" stroke-linecap="round" opacity=".55">
+        <path d="M640 276q20-8 40 0t40 0t40 0t40 0t40 0t40 0" stroke-width="2" />
+        <path d="M660 290q20-8 40 0t40 0t40 0t40 0t40 0" stroke-width="2" opacity=".7" />
+      </g>
+
+      <!-- Milwaukee: City Hall (Cream City brick), towers, Art Museum wings -->
+      <use href="#cityhall" fill="#D8C48C" /><use href="#cityhall" fill="url(#win)" opacity=".7" />
+      <path d="M908 128L925 62L942 128z" fill="#D8C48C" />
+      <circle cx="925" cy="142" r="7" fill="#F6EFDC" stroke="#0c1d33" stroke-width="1.5" />
+      <g fill="#0c1d33">
+        <rect x="982" y="76" width="48" height="224" /><rect x="992" y="58" width="28" height="18" /><path d="M1006 58V26" stroke="#0c1d33" stroke-width="3" />
+      </g>
+      <rect x="982" y="76" width="48" height="224" fill="url(#win)" />
+      <use href="#nwm" fill="#183656" /><use href="#nwm" fill="url(#win)" />
+
+      <rect x="1150" y="262" width="170" height="38" fill="#E8EEF5" />
+      <g>
+        <polygon points="1235,258 1170,216 1176,194 1190,176 1208,164 1226,158" fill="#F6EFDC" />
+        <polygon points="1235,258 1300,216 1294,194 1280,176 1262,164 1244,158" fill="#F6EFDC" />
+        <g stroke="#183656" stroke-width="1.4"><path d="M1235 258L1170 216M1235 258L1176 194M1235 258L1190 176M1235 258L1208 164M1235 258L1226 158M1235 258L1300 216M1235 258L1294 194M1235 258L1280 176M1235 258L1262 164M1235 258L1244 158" /></g>
+      </g>
+      <g stroke="#F6EFDC" stroke-width="2" fill="none"><path d="M1352 300L1338 92" /><path d="M1338 92L1262 270M1340 112L1290 270M1342 134L1318 270M1338 92L1340 272" opacity=".8" /></g>
+      <g fill="#183656"><rect x="1370" y="168" width="30" height="132" /><rect x="1404" y="196" width="36" height="104" /><rect x="1100" y="200" width="36" height="100" /></g>
+      <rect x="0" y="296" width="1440" height="4" fill="#0c1d33" />
+    </svg>
   </header>
 
-  <!-- ===================== ABOUT ===================== -->
-  <section id="about" class="section reveal">
-    <h2>About Me</h2>
-    <p>
-      I'm born and raised in Chicago, IL but currently call Milwaukee, WI home.
-      I love learning, and it's a life long hobby of mine. I enjoy learning facts about
-      animals, history, and of course, technology. I aspire to be a software developer
-      building efficient tools that solve problems and serve a purpose.
-    </p>
-    <p class="about-extra">
-      My path: I started in <strong>digital advertising at The Trade Desk</strong>, taught myself to code,
-      went on to <strong>mentor 400+ students at CodePath</strong> while shipping production Python, and now
-      I'm an <strong>intern at i.c.stars</strong> designing real software for a real client &mdash; and winning pitches doing it.
-    </p>
-
-    <h3>Skills</h3>
-    <ul class="skills-list">
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>TypeScript</li>
-      <li>Git &amp; GitHub</li>
-      <li>Java</li>
-      <li>MySQL</li>
-      <li>Python</li>
-      <li>Data Structures &amp; Algorithms</li>
-      <li>Wireframing</li>
-      <li>Code Review</li>
-      <li>Technical Mentoring</li>
+  <!-- ===================== STATS ===================== -->
+  <section class="ticker" aria-label="Highlights">
+    <ul class="stats">
+      <li class="stat"><span class="stat-num" data-count="400" data-suffix="+">400+</span><span class="stat-label">CS students mentored</span></li>
+      <li class="stat"><span class="stat-num" data-count="370" data-suffix="+">370+</span><span class="stat-label">automated tests on DataLager</span></li>
+      <li class="stat"><span class="stat-num stat-num-sm">4–7 s <small>to</small> 0.2 s</span><span class="stat-label">Home page load, after a SQL rewrite</span></li>
+      <li class="stat"><span class="stat-num" data-count="2">2</span><span class="stat-label">client pitches won vs. 3 other teams</span></li>
     </ul>
   </section>
 
-  <!-- ===================== EXPERIENCE ===================== -->
-  <section id="experience" class="section reveal">
-    <h2>Experience</h2>
-    <p class="section-intro">Where I've worked, what I shipped, and what I'm proudest of.</p>
+  <main id="main">
 
-    <ol class="timeline">
+    <!-- ===================== STORY (route map) ===================== -->
+    <section id="story" class="section reveal">
+      <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> My story</p>
+      <h2>A route map, not a straight line</h2>
+      <p class="section-intro">
+        Business first, code second, and now both together. Each stop taught me something I still use.
+      </p>
 
-      <!-- i.c.stars -->
-      <li class="job">
-        <div class="job-header">
-          <div>
-            <h3>Intern</h3>
-            <p class="company">i.c.stars <span class="job-type">&middot; Internship</span></p>
-          </div>
-          <p class="job-meta">Aug 2026 &ndash; Present<br /><span>Milwaukee, WI &middot; Hybrid</span></p>
+      <ol class="route">
+        <li class="stop stop-blue">
+          <span class="dot" aria-hidden="true"></span>
+          <p class="stop-when">Where it started</p>
+          <h3>Chicago, IL</h3>
+          <p>Born and raised. I grew up riding the L and learning how a big, messy system holds together.</p>
+        </li>
+        <li class="stop stop-red">
+          <span class="dot" aria-hidden="true"></span>
+          <p class="stop-when">2017 &ndash; 2021</p>
+          <h3>UW&ndash;Madison <span class="chip chip-red">Go Badgers</span></h3>
+          <p>Bachelor of Business Administration in Marketing and Management, Dean's List. This is where I learned how businesses understand customers, which still shapes how I think about products.</p>
+        </li>
+        <li class="stop stop-blue">
+          <span class="dot" aria-hidden="true"></span>
+          <p class="stop-when">2022 &ndash; 2023</p>
+          <h3>The Trade Desk &middot; Chicago</h3>
+          <p>Ad tech. I wrote SQL, triaged 20&ndash;40 Jira tickets a week, and worked with engineers on a CSV parser. I liked the engineering side more every week.</p>
+        </li>
+        <li class="stop stop-green">
+          <span class="dot" aria-hidden="true"></span>
+          <p class="stop-when">2025 &ndash; 2026 &middot; Remote</p>
+          <h3>CodePath Technical Fellow</h3>
+          <p>Taught myself to code, then taught 400+ students in a 10-week Python data structures course.</p>
+        </li>
+        <li class="stop stop-green">
+          <span class="dot" aria-hidden="true"></span>
+          <p class="stop-when">Expected Nov. 2028 &middot; Online</p>
+          <h3>Western Governors University</h3>
+          <p>B.S. in Computer Science. I've studied data structures, algorithms and more, and I'll pick it back up for senior-level coursework.</p>
+        </li>
+        <li class="stop stop-gold">
+          <span class="dot" aria-hidden="true"></span>
+          <p class="stop-when">Aug 2026 &ndash; now</p>
+          <h3>Milwaukee, WI &middot; i.c.stars</h3>
+          <p>Home now. I'm a software development intern building real software for a real client, and winning pitches while I do.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===================== VALUES ===================== -->
+    <section id="values" class="section section-dark reveal">
+      <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> What I care about</p>
+      <h2>Three things I try to live by</h2>
+      <div class="values">
+        <article class="value">
+          <svg viewBox="0 0 48 48" class="icon" aria-hidden="true"><path d="M8 10h14a4 4 0 0 1 4 4v24a4 4 0 0 0-4-4H8zM40 10H26v24h14z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+          <h3>Keep learning</h3>
+          <p>Learning is a lifelong hobby. I taught myself to code, then picked up FastAPI, React Native and MCP by building with them.</p>
+        </article>
+        <article class="value">
+          <svg viewBox="0 0 48 48" class="icon" aria-hidden="true"><circle cx="17" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="18" r="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 38c0-7 5-11 11-11s11 4 11 11M28 28c6-1 12 2 12 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <h3>Help and teach others</h3>
+          <p>The best way to learn is to explain it. I've mentored 400+ students through pair programming and debugging.</p>
+        </article>
+        <article class="value">
+          <svg viewBox="0 0 48 48" class="icon" aria-hidden="true"><path d="M24 6l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+          <h3>Leave it better than I found it</h3>
+          <p>I refactor in code review, write the tests, and fix the slow query. One page went from 4&ndash;7 s to 0.2 s.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== NEXT STOP (opportunities) ===================== -->
+    <section id="next-stop" class="section reveal">
+      <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> Looking for</p>
+      <h2>My next stop</h2>
+      <p class="section-intro">I'm open to roles in Milwaukee, Chicago, or remote. Here's what's on my board.</p>
+
+      <div class="board" role="table" aria-label="Roles I'm looking for">
+        <div class="board-head" role="row"><span role="columnheader">Destination</span><span role="columnheader">Why it fits</span><span role="columnheader">Status</span></div>
+        <div class="board-row" role="row">
+          <span class="dest" role="cell">Software Engineer</span>
+          <span class="why" role="cell">Python, TypeScript, React, SQL. I ship tested code through pull requests and CI.</span>
+          <span class="status" role="cell">Boarding</span>
         </div>
-
-        <p class="win">&#127942; Won the Sprint 1 pitch against 3 other teams &mdash; the client named my demo walkthrough as a major factor in their decision.</p>
-
-        <ul class="job-bullets">
-          <li>Designed wireframes for an <strong>ITIL ticket analytics web app</strong> for a client's project management teams: ticket lookup by ID, filtering by type, and trend views.</li>
-          <li>Delivered the <strong>winning Sprint 1 pitch</strong> out of 4 competing teams with a wireframe-based technical demo.</li>
-          <li>Scoping a <strong>RAG-based natural-language ticket search</strong> limited to the client's own data, plus secure access via password login and <strong>Microsoft SSO</strong>.</li>
-        </ul>
-        <ul class="tags">
-          <li>JavaScript</li><li>HTML</li><li>Wireframing</li><li>RAG</li><li>Microsoft SSO</li><li>ITIL</li>
-        </ul>
-      </li>
-
-      <!-- CodePath -->
-      <li class="job">
-        <div class="job-header">
-          <div>
-            <h3>Tech Fellow</h3>
-            <p class="company">CodePath</p>
-          </div>
-          <p class="job-meta">Jan 2025 &ndash; Feb 2026<br /><span>Remote</span></p>
+        <div class="board-row" role="row">
+          <span class="dest" role="cell">Product Manager</span>
+          <span class="why" role="cell">Marketing degree plus engineering experience. I turn client needs into features and wireframes.</span>
+          <span class="status" role="cell">Boarding</span>
         </div>
-
-        <p class="win">&#127891; Mentored 400+ computer science students through a 10-week Python data structures course.</p>
-
-        <ul class="job-bullets">
-          <li>Guided students through <strong>pair programming, debugging, and runtime analysis</strong> of recursion, trees, linked lists, and stacks.</li>
-          <li>Contributed <strong>production code</strong> to CodePath's internal Python codebase, partnering with senior engineers in code reviews to refactor inefficient algorithms and improve performance and readability.</li>
-          <li>Raised the bar on <strong>clean, maintainable Python</strong> across hundreds of student projects by teaching idiomatic patterns, modular design, and effective use of built-in data structures.</li>
-        </ul>
-        <ul class="tags">
-          <li>Python</li><li>Algorithms</li><li>Data Structures</li><li>Teaching</li><li>Code Review</li>
-        </ul>
-      </li>
-
-      <!-- The Trade Desk -->
-      <li class="job">
-        <div class="job-header">
-          <div>
-            <h3>Account Coordinator</h3>
-            <p class="company">The Trade Desk <span class="job-type">&middot; Full-time</span></p>
-          </div>
-          <p class="job-meta">Jun 2022 &ndash; Aug 2023<br /><span>Chicago, IL &middot; Hybrid</span></p>
+        <div class="board-row" role="row">
+          <span class="dest" role="cell">Business Analyst</span>
+          <span class="why" role="cell">SQL, data profiling and requirements work. A strong track toward product management.</span>
+          <span class="status" role="cell">Boarding</span>
         </div>
+      </div>
+    </section>
 
-        <p class="win">&#128200; Kept digital ad campaigns running smoothly at one of the world's leading ad tech companies.</p>
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section reveal">
+      <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> Things I've built</p>
+      <h2>Projects</h2>
+      <p class="section-intro">Three live demos you can click through right now, from my first project to my latest. Both are on Render's free tier, so the first load can take a moment to wake up.</p>
 
-        <ul class="job-bullets">
-          <li>Supported digital advertising campaigns by coordinating with internal teams and helping execute and <strong>optimize client accounts</strong>.</li>
-          <li>Worked cross-functionally with technical and client-facing teams to <strong>identify and resolve campaign issues</strong>, keeping delivery and performance on track.</li>
-          <li>Analyzed campaign data and performance trends to <strong>inform decisions</strong> and improve outcomes for clients.</li>
-        </ul>
-        <ul class="tags">
-          <li>Troubleshooting</li><li>Quality Assurance</li><li>Data Analysis</li><li>Client Success</li>
-        </ul>
-      </li>
+      <div class="projects">
 
-    </ol>
-  </section>
+        <article class="project">
+          <div class="shot shot-datalager">
+            <div class="shot-bar"><i></i><i></i><i></i><span>datalager-demo.onrender.com</span></div>
+            <img class="shot-main" src="assets/datalager-home.webp" alt="DataLager Home screen with a Needs attention panel of open P1 and P2 incidents" width="1200" height="632" onerror="this.closest('.shot').classList.add('no-img')" />
+            <div class="shot-fallback"><img src="assets/datalager-logo.svg" alt="" width="96" height="96" /><strong>DataLager</strong><span>ServiceNow Analytics</span></div>
+            <div class="thumbs" aria-label="More DataLager screens"><a class="thumb is-active" href="assets/datalager-home.webp" data-alt="DataLager Home screen with a Needs attention panel of open P1 and P2 incidents"><img src="assets/datalager-home-thumb.webp" alt="" width="320" height="168" /><span>Home</span></a><a class="thumb" href="assets/datalager-dashboards.webp" data-alt="DataLager Dashboards page with incident volume and opened-versus-resolved charts"><img src="assets/datalager-dashboards-thumb.webp" alt="" width="320" height="168" /><span>Dashboards</span></a><a class="thumb" href="assets/datalager-reports.webp" data-alt="DataLager report builder with filters, column picker and CSV download"><img src="assets/datalager-reports-thumb.webp" alt="" width="320" height="168" /><span>Reports</span></a><a class="thumb" href="assets/datalager-tickets.webp" data-alt="DataLager ticket search with filters and a table of incidents"><img src="assets/datalager-tickets-thumb.webp" alt="" width="320" height="168" /><span>Tickets</span></a></div>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">Team project &middot; i.c.stars &middot; 2026</p>
+            <div class="project-head"><img class="project-logo" src="assets/datalager-logo.svg" alt="DataLager logo" width="48" height="48" /><h3>DataLager</h3></div>
+            <p>Ticket analytics for a real client. Dashboards, reports and ticket search over ServiceNow exports, with role-based access and Microsoft SSO. The demo uses invented data.</p>
+            <ul class="tags"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>Docker</li><li>pytest &amp; Vitest</li></ul>
+            <a class="project-link" href="https://datalager-demo.onrender.com/" target="_blank" rel="noopener noreferrer">Try the live DataLager demo <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
 
-  <!-- ===================== PROJECTS ===================== -->
-  <section id="projects" class="section reveal">
-    <h2>Projects</h2>
+        <article class="project">
+          <div class="shot shot-pas">
+            <div class="shot-bar"><i></i><i></i><i></i><span>pas-web-c7jf.onrender.com</span></div>
+            <img class="shot-main" src="assets/pas-toolbox.webp" alt="Pas home screen asking what do you need right now, with a toolbox of exercises" width="1200" height="857" onerror="this.closest('.shot').classList.add('no-img')" />
+            <div class="shot-fallback"><img src="assets/pas-logo.png" alt="" width="96" height="96" /><strong>Pas</strong><span>a pocket-sized toolbox</span></div>
+            <div class="thumbs" aria-label="More Pas screens"><a class="thumb is-active" href="assets/pas-toolbox.webp" data-alt="Pas home screen asking what do you need right now, with a toolbox of exercises"><img src="assets/pas-toolbox-thumb.webp" alt="" width="320" height="229" /><span>Toolbox</span></a><a class="thumb" href="assets/pas-body-scan.webp" data-alt="Pas muscle release exercise guiding the user through body areas"><img src="assets/pas-body-scan-thumb.webp" alt="" width="320" height="229" /><span>Body scan</span></a><a class="thumb" href="assets/pas-breathing-setup.webp" data-alt="Pas box breathing setup with adjustable timings"><img src="assets/pas-breathing-setup-thumb.webp" alt="" width="320" height="229" /><span>Breathing setup</span></a><a class="thumb" href="assets/pas-breathing.webp" data-alt="Pas breathing exercise with an animated bar visual and countdown"><img src="assets/pas-breathing-thumb.webp" alt="" width="320" height="229" /><span>Breathing guide</span></a></div>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">Solo project &middot; Tech Expo &middot; Nov 2026</p>
+            <div class="project-head"><img class="project-logo" src="assets/pas-logo.png" alt="Pas logo" width="48" height="48" /><h3>Pas</h3></div>
+            <p>A pocket-sized toolbox of guided exercises for when you need a moment. No account, no tracking, and it works offline. It's the evolution of my first project, below.</p>
+            <ul class="tags"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Node &amp; Express</li><li>PostgreSQL</li></ul>
+            <a class="project-link" href="https://pas-web-c7jf.onrender.com/" target="_blank" rel="noopener noreferrer">Open Pas in your browser <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
 
-    <div class="project-grid">
+        <article class="project">
+          <div class="shot shot-affirm">
+            <div class="shot-bar"><i></i><i></i><i></i><span>jdrome.github.io/Affirmations-Generator</span></div>
+            <img class="shot-main" src="assets/affirmations-start.webp" alt="Affirmation Generator start screen with an Embrace button and instructions" width="1200" height="632" onerror="this.closest('.shot').classList.add('no-img')" />
+            <div class="shot-fallback"><img src="assets/affirmations-logo.svg" alt="" width="96" height="96" /><strong>Affirmation Generator</strong><span>my first project</span></div>
+            <div class="thumbs" aria-label="More Affirmation Generator screens"><a class="thumb is-active" href="assets/affirmations-start.webp" data-alt="Affirmation Generator start screen with an Embrace button and instructions"><img src="assets/affirmations-start-thumb.webp" alt="" width="320" height="168" /><span>Start</span></a><a class="thumb" href="assets/affirmations-needed.webp" data-alt="Affirmation Generator showing the affirmation I am needed"><img src="assets/affirmations-needed-thumb.webp" alt="" width="320" height="168" /><span>Needed</span></a><a class="thumb" href="assets/affirmations-valued.webp" data-alt="Affirmation Generator showing the affirmation I am valued and helpful"><img src="assets/affirmations-valued-thumb.webp" alt="" width="320" height="168" /><span>Valued</span></a><a class="thumb" href="assets/affirmations-pace.webp" data-alt="Affirmation Generator showing the affirmation I can go at my own pace"><img src="assets/affirmations-pace-thumb.webp" alt="" width="320" height="168" /><span>My pace</span></a></div>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">Solo project &middot; My first project</p>
+            <div class="project-head"><img class="project-logo" src="assets/affirmations-logo.svg" alt="Affirmation Generator logo" width="48" height="48" /><h3>Affirmation Generator</h3></div>
+            <p>Press one button, get a kind thought. It's simple, but it's where I started coding, and it's the seed Pas grew from.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="project-link" href="https://jdrome.github.io/Affirmations-Generator/" target="_blank" rel="noopener noreferrer">Try the Affirmation Generator <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+      </div>
 
-      <article class="project-card">
-        <h3>Affirmation Generator</h3>
-        <p>
-          Built with HTML, CSS, and JavaScript, this project aims to give people an
-          easy avenue to building a positive affirmation practice.
-        </p>
-        <a href="https://jdrome.github.io/Affirmations-Generator/" class="project-link">View Project</a>
-      </article>
+    </section>
 
-      <article class="project-card">
-        <h3>Scrunch</h3>
-        <p>A remix on the classic game, snake, built with Java.</p>
-        <a href="https://github.com/jdome/Scrunch" class="project-link">View Project</a>
-      </article>
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience" class="section reveal">
+      <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> Where I've worked</p>
+      <h2>Experience</h2>
 
-      <article class="project-card">
-        <h3>Oro</h3>
-        <p>A personal finance app (in development) being built with Java.</p>
-        <a href="https://github.com/jdrome/oro" class="project-link">View Project</a>
-      </article>
+      <div class="jobs">
+        <article class="job">
+          <div class="job-header">
+            <div><h3>Software Development Intern</h3><p class="company">i.c.stars &middot; Milwaukee, WI</p></div>
+            <p class="job-meta">Aug 2026 &ndash; Present</p>
+          </div>
+          <ul class="job-bullets">
+            <li>Built <strong>DataLager</strong> with a team: a ServiceNow analytics web app for a client.</li>
+            <li>Added <strong>role-based access and Microsoft SSO</strong>, and covered the app with <strong>370+ automated tests</strong> and CI that gates every deploy.</li>
+            <li>Cut Home page load from <strong>4&ndash;7 s to 0.2 s</strong> by rewriting a slow SQL query and caching results.</li>
+            <li>Won the <strong>Sprint 1 client pitch</strong> and the <strong>Sprint 3 final presentation</strong>, beating three other teams both times.</li>
+          </ul>
+        </article>
 
-    </div>
-  </section>
+        <article class="job">
+          <div class="job-header">
+            <div><h3>Technical Fellow</h3><p class="company">CodePath &middot; Remote</p></div>
+            <p class="job-meta">Jan 2025 &ndash; Feb 2026</p>
+          </div>
+          <ul class="job-bullets">
+            <li><strong>Mentored 400+ students</strong> in a 10-week Python data structures course through pair programming and debugging.</li>
+            <li>Refactored the course's data structures and algorithms solution code with senior engineers in code review.</li>
+          </ul>
+        </article>
 
-  <!-- ===================== CONTACT ===================== -->
-  <section id="contact" class="section reveal">
-    <h2>Get In Touch</h2>
-    <p>Want to work together or just say hi? Reach out.</p>
+        <article class="job">
+          <div class="job-header">
+            <div><h3>Account Coordinator</h3><p class="company">The Trade Desk &middot; Chicago, IL</p></div>
+            <p class="job-meta">Jun 2022 &ndash; Aug 2023</p>
+          </div>
+          <ul class="job-bullets">
+            <li>Analyzed campaign data with <strong>SQL</strong> to support better ad targeting.</li>
+            <li>Resolved <strong>20&ndash;40 Jira tickets a week</strong> by reproducing bugs, reading logs and coordinating fixes between engineers and clients.</li>
+            <li>Scoped and delivered a CSV parser with engineers that automated <strong>50+ campaign setups</strong>, saving 30+ days of manual work and driving <strong>$160k</strong> in additional revenue.</li>
+          </ul>
+        </article>
+      </div>
 
-    <ul class="contact-list">
-      <li><a href="mailto:josedanilromero@gmail.com">Email</a></li>
-      <li><a href="https://github.com/jdrome" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://linkedin.com/in/josedanilromero" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-    </ul>
-  </section>
+      <h3 class="subhead">Skills</h3>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, Java, TypeScript, JavaScript, SQL, HTML, CSS, Bash</dd></div>
+        <div><dt>Frameworks</dt><dd>FastAPI, React, React Native, Expo, Node.js, Express, Spring Boot</dd></div>
+        <div><dt>Testing &amp; CI/CD</dt><dd>pytest, Vitest, JUnit, Postman, GitHub Actions</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Docker, Render, Microsoft SSO, Claude API, MCP, Jira, Linux</dd></div>
+      </dl>
 
-  <!-- ===================== FOOTER ===================== -->
+      <h3 class="subhead">Education</h3>
+      <div class="edu">
+        <article class="edu-card edu-uw">
+          <h4>University of Wisconsin&ndash;Madison</h4>
+          <p>Bachelor of Business Administration in Marketing and Management</p>
+          <p class="edu-meta">Dean's List &middot; 2017 &ndash; 2021</p>
+        </article>
+        <article class="edu-card edu-wgu">
+          <h4>Western Governors University</h4>
+          <p>B.S. in Computer Science</p>
+          <p class="edu-meta">Expected Nov. 2028 &middot; Online</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== RESUME ===================== -->
+    <section id="resume" class="section reveal">
+      <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> The one-pager</p>
+      <h2>Résumé</h2>
+      <div class="hero-actions left">
+        <a href="assets/Jose_Romero_Resume.pdf" class="button" download>Download PDF</a>
+        <a href="assets/Jose_Romero_Resume.pdf" class="button button-ghost-dark" target="_blank" rel="noopener noreferrer">Open in a new tab</a>
+      </div>
+      <div class="resume-frame">
+        <object data="assets/Jose_Romero_Resume.pdf#view=FitH" type="application/pdf" aria-label="Jose Romero résumé (PDF)">
+          <a href="assets/Jose_Romero_Resume.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="assets/resume-preview.png" alt="Preview of Jose Romero's résumé. Tap to open the PDF." loading="lazy" />
+          </a>
+        </object>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section section-dark contact reveal">
+      <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> Say hello</p>
+      <h2>Let's talk</h2>
+      <p class="section-intro">Hiring, building something, or just want a coffee chat? I'd love to hear from you.</p>
+      <ul class="contact-list">
+        <li><a class="contact-btn" href="mailto:josedanilromero@gmail.com">Email me</a></li>
+        <li><a class="contact-btn" href="https://www.linkedin.com/in/josedanilromero/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a class="contact-btn" href="https://github.com/jdrome" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
   <footer class="footer">
-    <p>&copy; 2026 Jose Romero. Built with HTML, CSS, and GitHub Pages.</p>
+    <div class="flag-stripes" aria-hidden="true"><span></span><span></span></div>
+    <p>&copy; 2026 Jose Romero &middot; Chicago-born, Milwaukee-built &middot; <span class="star" aria-hidden="true">&#9733;</span></p>
   </footer>
 
-  <!-- Small bit of polish: scroll reveal + count-up numbers. Page works fine without it. -->
-  <script>
-    (function () {
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduce || !('IntersectionObserver' in window)) return;
-
-      document.documentElement.classList.add('js');
-
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.12 });
-      document.querySelectorAll('.reveal, .job').forEach(function (el) { io.observe(el); });
-
-      document.querySelectorAll('[data-count]').forEach(function (el) {
-        var target = +el.dataset.count, suffix = el.dataset.suffix || '', t0 = null;
-        function tick(t) {
-          if (!t0) t0 = t;
-          var p = Math.min((t - t0) / 1200, 1);
-          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
-          if (p < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-      });
-    })();
-  </script>
-
+  <script src="script.js"></script>
 </body>
 </html>
