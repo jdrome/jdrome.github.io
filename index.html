@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jose Romero — Software Engineer &amp; Future Product Manager</title>
-  <meta name="description" content="Jose Romero: Chicago-born, Milwaukee-based developer with a UW-Madison business degree. Open to Software Engineering, Product Management and Business Analyst roles." />
+  <title>Jose Romero — Software Developer | Milwaukee, WI</title>
+  <meta name="description" content="Jose Romero: Chicago-born, Milwaukee-based developer with a UW-Madison business degree. Open to software engineering roles, plus product and business analyst roles." />
   <meta property="og:title" content="Jose Romero — Chicago-born, Milwaukee-built" />
   <meta property="og:description" content="Software developer with a business background. See DataLager, Pas, and my résumé." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1B2B'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%2341B6E6'%3EJR%3C/text%3E%3C/svg%3E" />
@@ -40,9 +40,9 @@
       <p class="eyebrow"><span class="star" aria-hidden="true">&#9733;</span> Chicago-born &middot; Milwaukee-built</p>
       <h1>Hi, I'm Jose Romero.</h1>
       <p class="tagline">
-        I build useful software and I know the business it has to serve.
-        A marketing degree, a few years in ad tech, and a lot of code later, I'm aiming at
-        <strong>software engineering</strong> and <strong>product management</strong>.
+        I design and deliver useful software, and I know the business it has to serve.
+        A marketing degree, some time in ad tech, and a lot of code later, I'm aiming at
+        <strong>software engineering</strong> roles.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="button">See my projects</a>
@@ -142,7 +142,7 @@
     <ul class="stats">
       <li class="stat"><span class="stat-num" data-count="400" data-suffix="+">400+</span><span class="stat-label">CS students mentored</span></li>
       <li class="stat"><span class="stat-num" data-count="370" data-suffix="+">370+</span><span class="stat-label">automated tests on DataLager</span></li>
-      <li class="stat"><span class="stat-num stat-num-sm">4–7 s <small>to</small> 0.2 s</span><span class="stat-label">Home page load, after a SQL rewrite</span></li>
+      <li class="stat"><span class="stat-num stat-num-sm">4–7 s <small>to</small> 0.2 s</span><span class="stat-label">Home page load (local), after a SQL fix</span></li>
       <li class="stat"><span class="stat-num" data-count="2">2</span><span class="stat-label">client pitches won vs. 3 other teams</span></li>
     </ul>
   </section>
@@ -190,9 +190,9 @@
         </li>
         <li class="stop stop-gold">
           <span class="dot" aria-hidden="true"></span>
-          <p class="stop-when">Aug 2026 &ndash; now</p>
+          <p class="stop-when">Aug &ndash; Dec 2026</p>
           <h3>Milwaukee, WI &middot; i.c.stars</h3>
-          <p>Home now. I'm a software development intern building real software for a real client, and winning pitches while I do.</p>
+          <p>Home now. As a software development intern I helped design and deliver software for a real client, and won pitches along the way.</p>
         </li>
       </ol>
     </section>
@@ -215,7 +215,7 @@
         <article class="value">
           <svg viewBox="0 0 48 48" class="icon" aria-hidden="true"><path d="M24 6l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
           <h3>Leave it better than I found it</h3>
-          <p>I refactor in code review, write the tests, and fix the slow query. One page went from 4&ndash;7 s to 0.2 s.</p>
+          <p>I review every pull request, back changes with tests, and chase down slow queries. One page went from 4&ndash;7 s to 0.2 s locally.</p>
         </article>
       </div>
     </section>
@@ -250,7 +250,7 @@
     <section id="projects" class="section reveal">
       <p class="kicker"><span class="star" aria-hidden="true">&#9733;</span> Things I've built</p>
       <h2>Projects</h2>
-      <p class="section-intro">Three live demos you can click through right now, from my first project to my latest. Both are on Render's free tier, so the first load can take a moment to wake up.</p>
+      <p class="section-intro">Three live demos you can click through right now, from my first project to my latest. DataLager and Pas run on Render's free tier, so the first load can take a moment to wake up.</p>
 
       <div class="projects">
 
@@ -314,12 +314,15 @@
         <article class="job">
           <div class="job-header">
             <div><h3>Software Development Intern</h3><p class="company">i.c.stars &middot; Milwaukee, WI</p></div>
-            <p class="job-meta">Aug 2026 &ndash; Present</p>
+            <p class="job-meta">Aug 2026 &ndash; Dec 2026</p>
           </div>
           <ul class="job-bullets">
-            <li>Built <strong>DataLager</strong> with a team: a ServiceNow analytics web app for a client.</li>
-            <li>Added <strong>role-based access and Microsoft SSO</strong>, and covered the app with <strong>370+ automated tests</strong> and CI that gates every deploy.</li>
-            <li>Cut Home page load from <strong>4&ndash;7 s to 0.2 s</strong> by rewriting a slow SQL query and caching results.</li>
+            <li>Designed and delivered <strong>DataLager</strong>, a client-facing ServiceNow analytics app (<strong>React</strong>, <strong>FastAPI</strong>, <strong>PostgreSQL</strong>).</li>
+            <li>Created wireframes, demoed to the client each sprint, and added dashboard improvements such as a weekly view.</li>
+            <li>Defined <strong>role-based access</strong> rules (P1/P2 incidents hidden from team members); set up and tested <strong>Microsoft SSO</strong>.</li>
+            <li>Investigated a slow Home page and directed troubleshooting that traced it to a <strong>SQL</strong> query pulling the full ticket history; optimization and caching cut load time from about <strong>4&ndash;7 s to 0.2 s</strong> locally.</li>
+            <li>Opened, reviewed, and merged <strong>20+ GitHub pull requests</strong>; <strong>370+ automated tests</strong> run in GitHub Actions CI.</li>
+            <li>Designed a read-only AI assistant using <strong>MCP</strong> tools, tested on sample data only.</li>
             <li>Won the <strong>Sprint 1 client pitch</strong> and the <strong>Sprint 3 final presentation</strong>, beating three other teams both times.</li>
           </ul>
         </article>
@@ -331,7 +334,7 @@
           </div>
           <ul class="job-bullets">
             <li><strong>Mentored 400+ students</strong> in a 10-week Python data structures course through pair programming and debugging.</li>
-            <li>Refactored the course's data structures and algorithms solution code with senior engineers in code review.</li>
+            <li>Identified an incorrect course solution, wrote and tested a correction, and had it adopted by a senior engineer.</li>
           </ul>
         </article>
 
@@ -343,17 +346,18 @@
           <ul class="job-bullets">
             <li>Analyzed campaign data with <strong>SQL</strong> to support better ad targeting.</li>
             <li>Resolved <strong>20&ndash;40 Jira tickets a week</strong> by reproducing bugs, reading logs and coordinating fixes between engineers and clients.</li>
-            <li>Scoped and delivered a CSV parser with engineers that automated <strong>50+ campaign setups</strong>, saving 30+ days of manual work and driving <strong>$160k</strong> in additional revenue.</li>
+            <li>Translated requirements into an engineer-built CSV parser that automated <strong>50+ campaign setups</strong>, saving 30+ days of manual work and contributing to <strong>$160K</strong> in additional revenue.</li>
           </ul>
         </article>
       </div>
 
       <h3 class="subhead">Skills</h3>
       <dl class="skills">
-        <div><dt>Languages</dt><dd>Python, Java, TypeScript, JavaScript, SQL, HTML, CSS, Bash</dd></div>
-        <div><dt>Frameworks</dt><dd>FastAPI, React, React Native, Expo, Node.js, Express, Spring Boot</dd></div>
-        <div><dt>Testing &amp; CI/CD</dt><dd>pytest, Vitest, JUnit, Postman, GitHub Actions</dd></div>
-        <div><dt>Tools</dt><dd>Git, GitHub, Docker, Render, Microsoft SSO, Claude API, MCP, Jira, Linux</dd></div>
+        <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, Java, SQL (PostgreSQL, MySQL, SQL Server)</dd></div>
+        <div><dt>Frameworks &amp; APIs</dt><dd>FastAPI, React, Node.js/Express, Spring Boot, JPA/Hibernate, React Native, REST APIs</dd></div>
+        <div><dt>Testing &amp; CI/CD</dt><dd>pytest, Vitest, Postman, GitHub Actions, Docker</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Jira, Render, Linux, AI development tools (Claude, ChatGPT)</dd></div>
+        <div><dt>Certification</dt><dd><a href="https://cs.lpi.org/caf/Xamman/certification/verify/LPI000678821/b8pxzxrv5f" target="_blank" rel="noopener noreferrer">Linux Essentials (Linux Professional Institute)</a></dd></div>
       </dl>
 
       <h3 class="subhead">Education</h3>
